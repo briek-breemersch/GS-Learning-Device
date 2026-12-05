@@ -4,6 +4,7 @@
 
 
 **Inleiding discovery fase**
+
 **Max. 1000 woorden.**   
 **Maak voldoende gebruik van schematische/grafische weergaves en tabellen.**
 ## Doestellingen
@@ -27,23 +28,26 @@ Analyseframeworks|Structureren van bevindingen|Innovatrix, mindmaps en PESTLE-an
 
 1. Literatuurstudie
 
-De literatuurstudie had als doel de belangrijkste problemen van volwassen studenten in afstandsonderwijs te identificeren. Er werden minimaal tien wetenschappelijke bronnen geraadpleegd. De zoekvragen werden ingevoerd in Consensus.app, waarna relevante papers werden geselecteerd op basis van abstract, conclusie en inhoudelijke relevantie.
+De literatuurstudie had als doel de belangrijkste problemen die volwassen in afstandsonderwijs ervaren te identificeren. De zoekvragen werden ingevoerd in Consensus.app, waarna relevante papers werden geselecteerd op basis van abstract, conclusie en inhoudelijke relevantie.
+Uit de verschillende wetenschappelijke bronnen die werden geselecteerd werden er, na het lezen, uiteindelijk tien opgenomen in de discussie. 
 
-De verzamelde inzichten werden gecategoriseerd per onderzoeksvraag en vervolgens vertaald naar een "How Might We"-statement en key facts voor het ontwerptraject. Ook werden de Innovatrix en stakeholder-mindmaps gebruikt om de probleemruimte visueel te structureren.
+De verzamelde inzichten werden gecategoriseerd per onderzoeksvraag en vervolgens vertaald naar een "How Might We"-statement en key facts voor het ontwerptraject. Ook werden de Innovatrix en stakeholder-mindmaps gebruikt om de probleemruimte te structureren.
 
-Protocol: Protocol Literatuurstudie PGO 2IO.docx
+Protocol: [deze link werkt nog niet]()
 
 2. Expertinterviews
 
 Drie experts werden geïnterviewd:
 
-Expert	ExpertiseJeroen Bourgonjon	Onderwijskunde en digitale leeromgevingen
-Margot Verhelst	Digitale inclusie en e-inclusie
-Tony Belpaeme	AI, sociale robots en onderwijs in Tanzania
+|Respondent|Expertise|
+|:-|:-|
+|Jeroen Bourgonjon|Onderwijskunde, digitale leeromgevingen en gamification|
+|Margot Verhelst|Digitale inclusie en e-inclusie|
+|Tony Belpaeme|AI, sociale robots en onderwijs in Tanzania|
 
-De interviews hadden als doel om bevindingen uit de literatuur te verifiëren en inzichten te verzamelen die niet in de literatuur teruggevonden werden. Semi-gestructureerde topic guides werden opgesteld op basis van dezelfde onderzoeksvragen als de literatuurstudie. De resultaten werden geanalyseerd via een PESTLE-analyse.
+De interviews hadden als doel om bevindingen uit de literatuur te verifiëren en genuanceerde inzichten te verzamelen die niet in de literatuur teruggevonden werden. Semi-gestructureerde topic guides werden opgesteld op basis van dezelfde onderzoeksvragen als de literatuurstudie, en aangepast naar de expertise van de respondent. De resultaten werden geanalyseerd via een PESTLE-analyse.
 
-Protocol: protocol - Expertinterview PGO.docx
+Protocol: [deze link werkt nog niet]()
 
 **Hoe onderzocht je dit? Wees volledig.**    
 **Leg uit welke onderzoeksmethoden werden uitgevoerd en hoe dit werd aangepakt (link door naar het protocol).**
