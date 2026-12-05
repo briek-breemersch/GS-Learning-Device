@@ -14,11 +14,11 @@
     
 ## Definition
 
-* User testing wave 1 (N=x)
+* User testing wave 1 (N=3)
   * [Protocol](url)
   * [Rapport](url)
     
-* User testing wave 2 (N=x)
+* User testing wave 2 (N=5)
   * [Protocol](url)
   * [Rapport](url)
 
