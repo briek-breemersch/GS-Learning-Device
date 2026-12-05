@@ -4,11 +4,11 @@
 
 ## Discovery
 
-* Literatuuronderzoek (N=x)
+* Literatuuronderzoek (N=10)
   * [Protocol](url)
   * [Rapport](url)
     
-* Interviews (N=x)
+* Expert Interviews (N=3)
   * [Protocol](url)
   * [Rapport](url)
     
