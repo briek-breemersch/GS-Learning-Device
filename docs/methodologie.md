@@ -1,5 +1,15 @@
 [← Terug naar hoofdpagina](../README.md)
 # Methodologie
+
+Voor het opvolgen en structureren van deze ontwerpopdracht werdt een methodologie aangereikt door het vak, deze werd gebruikt om het ontwerpproces op te delen in verschillende fasen met telkens gedefinieerde deliverables.
+
+Zelfstandig (binnen het team) werden dezed eliverables opgesplitst in deeltaken en verdeeld, hier werden tussendeadlines aan verbonden. Hierdoor bleef tijdens elke fase het overzicht behouden kon nagegaan worden of het ontwerpproces nog volgens de vooropgestelde tijdlijn aan het verlopen was en eventuaal een inhaalbeweging worden gemaakt.
+
+<p align="left">
+  <img src="img/Methodologie_tijdlijn" width="100%">
+  <img src="img/Prototype_tijdlijn" width="32%">
+</p>
+
 Max 400 woorden.   
 Beschrijf je methodologie (voor sem 1, enkel SEM1, zie les methodologie).    
    
