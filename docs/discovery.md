@@ -26,7 +26,7 @@ Literatuurstudie|In kaart brengen van bestaande kennis en uitdagingen|	Probleemd
 Expertinterviews|Valideren en aanvullen van literatuurinzichten|	Contextspecifieke inzichten en praktijkvoorbeelden|
 Analyseframeworks|Structureren van bevindingen|Innovatrix, mindmaps en PESTLE-analyse
 
-1. Literatuurstudie
+**1. Literatuurstudie**
 
 De literatuurstudie had als doel de belangrijkste problemen die volwassen in afstandsonderwijs ervaren te identificeren. De zoekvragen werden ingevoerd in Consensus.app, waarna relevante papers werden geselecteerd op basis van abstract, conclusie en inhoudelijke relevantie.
 Uit de verschillende wetenschappelijke bronnen die werden geselecteerd werden er, na het lezen, uiteindelijk tien opgenomen in de discussie. 
@@ -35,7 +35,7 @@ De verzamelde inzichten werden gecategoriseerd per onderzoeksvraag en vervolgens
 
 Protocol: [deze link werkt nog niet]()
 
-2. Expertinterviews
+**2. Expertinterviews**
 
 Drie experts werden geïnterviewd:
 
@@ -45,28 +45,32 @@ Drie experts werden geïnterviewd:
 |Margot Verhelst|Digitale inclusie en e-inclusie|
 |Tony Belpaeme|AI, sociale robots en onderwijs in Tanzania|
 
-De interviews hadden als doel om bevindingen uit de literatuur te verifiëren en genuanceerde inzichten te verzamelen die niet in de literatuur teruggevonden werden. Semi-gestructureerde topic guides werden opgesteld op basis van dezelfde onderzoeksvragen als de literatuurstudie, en aangepast naar de expertise van de respondent. De resultaten werden geanalyseerd via een PESTLE-analyse.
+De interviews hadden als doel om bevindingen uit de literatuur te verifiëren en meer genuanceerde/praktische inzichten te verzamelen. Semi-gestructureerde topic guides werden opgesteld op basis van dezelfde onderzoeksvragen als de literatuurstudie, en aangepast naar de expertise van de respondent. De resultaten werden geanalyseerd via een PESTLE-analyse.
 
 Protocol: [deze link werkt nog niet]()
 
 **Hoe onderzocht je dit? Wees volledig.**    
 **Leg uit welke onderzoeksmethoden werden uitgevoerd en hoe dit werd aangepakt (link door naar het protocol).**
 ## Resultaten
-Samenvatting van de belangrijkste bevindingen
-Overzicht probleemruimte
-Thema	Belangrijkste bevindingTijdsarmoede	Moeilijke balans tussen werk, gezin en studie
-Digitale kloof	Problemen met internet, apparaten en digitale vaardigheden
-Motivatie	Lage betrokkenheid door passieve leeromgevingen
-Sociale isolatie	Gebrek aan interactie met medestudenten en docenten
-Usability	Complexe interfaces verhogen cognitieve belasting
-Institutionele ondersteuning	Toegang zonder begeleiding leidt tot hoge uitval
-Key Finding 1: Toegang is niet hetzelfde als participatie
+Hieronder volgt een samenvatting van de belangrijkste bevindingen.
+
+**Overzicht probleemruimte**
+|Thema|Belangrijkste bevinding|
+|-|-|
+|Tijdsarmoede|Moeilijke balans tussen werk, gezin en studie|
+|Digitale kloof|Problemen met internet, apparaten en digitale vaardigheden|
+|Motivatie|Lage betrokkenheid door passieve leeromgevingen|
+|Sociale isolatie|Gebrek aan interactie met medestudenten en docenten|
+|Usability|Complexe interfaces verhogen cognitieve belasting|
+|Institutionele ondersteuning|Toegang zonder begeleiding leidt tot hoge uitval|
+
+**Key Finding 1: Toegang is niet hetzelfde als participatie**
 
 De literatuur toont aan dat formele toegang tot technologie onvoldoende is om leerresultaten te garanderen. Apparaten en internet vormen slechts de eerste laag van digitale inclusie. Digitale geletterdheid, kritisch denken en ondersteuning blijken minstens even belangrijk.
 
 "Formele toegang zonder adequate academische ondersteuning en digitale geletterdheid is onvoldoende om werkelijke educatieve gelijkheid te realiseren."
 
-Key Finding 2: Tijdsarmoede is de grootste barrière
+**Key Finding 2: Tijdsarmoede is de grootste barrière**
 
 Werkende volwassenen moeten leren inpassen tussen werk, familie en andere verantwoordelijkheden. Dit leidt tot leren in korte tijdsvensters en onderweg. Flexibiliteit is daarom essentieel.
 
@@ -83,13 +87,13 @@ Alle experts benadrukten het belang van participatief ontwerp en culturele afste
 
 Belangrijke quotes
 
-"Ontwerp niet voor mensen maar met mensen." - Margot Verhelst
+*"Ontwerp niet voor mensen maar met mensen."* - Margot Verhelst
 
-"Blijf praten met de mensen voor wie je bouwt." - Jeroen Bourgonjon
+*"Blijf praten met de mensen voor wie je bouwt."* - Jeroen Bourgonjon
 
-Tony Belpaeme toonde aan hoe educatieve AI-systemen in Tanzania alleen succesvol werden wanneer voorbeelden werden aangepast aan de lokale context (bv. maïsvelden i.p.v. pizza's).
+Tony Belpaeme toonde aan hoe educatieve AI-systemen in Tanzania alleen succesvol werden wanneer voorbeelden werden aangepast aan de lokale context (bv. maïsvelden i.p.v. pizza's om breuken uit te leggen).
 
-Key Finding 4: Smartphones domineren
+**Key Finding 4: Smartphones domineren**
 
 Zowel de literatuur als de interviews wijzen erop dat smartphones vaak het primaire digitale toestel zijn, vooral in ontwikkelingslanden. Laptops zijn minder toegankelijk en internetverbindingen zijn vaak instabiel.
 
